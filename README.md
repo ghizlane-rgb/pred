@@ -1,1 +1,6 @@
-# pred
+streamlit==1.51.0
+pandas
+numpy
+scikit-learn
+joblib
+requests
